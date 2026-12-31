@@ -1287,3 +1287,37 @@ section {
 #footer .credits a {
   color: #34b7a7;
 }
+/*--------------------------------------------------------------
+# Visitor counter
+--------------------------------------------------------------*/
+#visit-counter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 6px 16px;
+  max-width: 100%;
+  border: 1px solid #d3d2cf;
+  border-radius: 50px;
+  background: #fff;
+  font-size: 14px;
+  color: #222222;
+}
+
+#visit-counter[hidden] {
+  display: none;
+}
+
+#visit-counter .visit-count {
+  font-weight: 600;
+  color: #34b7a7;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 575px) {
+  #visit-counter {
+    font-size: 13px;
+    padding: 5px 14px;
+  }
+}
