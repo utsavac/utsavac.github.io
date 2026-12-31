@@ -1840,3 +1840,246 @@ h1, h2, h3, h4 {
 .resume .resume-item h4 {
   font-family: "Raleway", sans-serif;
 }
+
+/*--------------------------------------------------------------
+# Home page sections
+--------------------------------------------------------------*/
+.display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  color: #3a2a20;
+  letter-spacing: 0;
+}
+
+.kicker {
+  font-family: "Raleway", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #b9652f;
+  margin-bottom: 10px;
+}
+
+#hero + #main.home {
+  margin-top: 0;
+}
+
+.home section {
+  padding: 90px 0;
+}
+
+.home .home-head {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.home .home-head h2 {
+  font-size: 44px;
+  margin: 0;
+}
+
+.home-intro h2 {
+  font-size: 46px;
+  line-height: 1.12;
+  margin-bottom: 20px;
+}
+
+.home-intro p {
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.home-portrait {
+  border-radius: 6px;
+  box-shadow: 0 20px 50px rgba(58, 42, 32, 0.2);
+  width: 100%;
+  max-height: 560px;
+  object-fit: cover;
+}
+
+.home-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 46px;
+  margin: 28px 0 34px;
+}
+
+.home-stats strong {
+  display: block;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 54px;
+  line-height: 1;
+  font-weight: 600;
+  color: #b9652f;
+}
+
+.home-stats span {
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #6b5648;
+}
+
+.home-work {
+  background: #faf5ee;
+}
+
+.feature-card {
+  display: block;
+  position: relative;
+  color: #3a2a20;
+}
+
+.feature-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(58, 42, 32, 0.14);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.feature-card:hover img {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(58, 42, 32, 0.22);
+}
+
+.feature-card .label {
+  display: block;
+  margin-top: 16px;
+  font-family: "Raleway", sans-serif;
+  font-size: 12px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #b9652f;
+}
+
+.feature-card h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  margin: 4px 0 0;
+  color: #3a2a20;
+}
+
+.feature-card:hover h3 {
+  color: #b9652f;
+}
+
+.home-approach .step {
+  padding: 30px 28px;
+  height: 100%;
+  border-top: 3px solid #b9652f;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(58, 42, 32, 0.08);
+}
+
+.home-approach .step .num {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 40px;
+  color: #e3c4a8;
+  font-weight: 600;
+}
+
+.home-approach .step h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 30px;
+  font-weight: 600;
+  color: #3a2a20;
+  margin: 4px 0 10px;
+}
+
+.home-approach .step p {
+  margin: 0;
+  line-height: 1.8;
+}
+
+.home-cta {
+  background: linear-gradient(135deg, #b9652f, #8a4a24);
+  color: #fff;
+}
+
+.home-cta h2 {
+  color: #fff;
+  font-size: 42px;
+}
+
+.home-cta p {
+  font-size: 17px;
+  opacity: 0.92;
+  margin-bottom: 26px;
+}
+
+.btn-light-cta {
+  background: #fff;
+  color: #7a3f1c;
+}
+
+.btn-light-cta:hover {
+  background: #3a2a20;
+  color: #fff;
+}
+
+@media (max-width: 767px) {
+  .home section {
+    padding: 56px 0;
+  }
+
+  .home-intro h2,
+  .home .home-head h2,
+  .home-cta h2 {
+    font-size: 32px;
+  }
+
+  .home-stats strong {
+    font-size: 42px;
+  }
+}
+
+/* Serif display for section and project titles */
+.section-title h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 44px;
+  letter-spacing: 2px;
+}
+
+.pd-side .portfolio-description h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 36px;
+  line-height: 1.1;
+}
+
+.pd-kicker {
+  font-family: "Raleway", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #b9652f;
+  margin-bottom: 6px;
+}
+
+.pd-summary {
+  font-size: 17px;
+  font-style: italic;
+  color: #6b5648;
+}
+
+.feature-card img {
+  height: auto;
+}
+
+.home-portrait {
+  height: auto;
+}
+
+@media (max-width: 992px) {
+  #hero {
+    min-height: 0;
+  }
+}
+
+.home, .home section {
+  overflow-x: clip;
+}

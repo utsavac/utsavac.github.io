@@ -52,7 +52,7 @@
     '</div>' +
     '<div class="col-lg-4 order-first order-lg-last"><div class="pd-side">' +
       '<div class="portfolio-info"><h3>Project information</h3><ul>' + facts + '</ul>' + award + '</div>' +
-      '<div class="portfolio-description"><h2>' + esc(p.title) + '</h2>' + desc + challenges + '</div>' +
+      '<div class="portfolio-description"><p class="pd-kicker">' + esc(p.categoryLabel) + ' &middot; ' + esc(p.firm) + '</p><h2>' + esc(p.title) + '</h2><p class="pd-summary">' + esc(p.summary) + '</p>' + desc + challenges + '</div>' +
     '</div></div>';
 
   if (pager && list.length > 1) {
