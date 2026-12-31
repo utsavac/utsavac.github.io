@@ -1,12 +1,12 @@
 /* Portfolio projects. Edit text here; images live in assets/img/portfolio/<slug>/ */
 window.PORTFOLIO = [
   {
-    "slug": "sukh-sagar",
-    "title": "Sukh Sagar Residence",
+    "slug": "terracotta-house",
+    "title": "Terracotta House (Sukh Sagar)",
     "category": "residential",
     "categoryLabel": "Residential",
     "firm": "Archohm Consults",
-    "summary": "A four-storey family home in Agra where every floor has its own character and the family still lives as one.",
+    "summary": "A warm terracotta-and-concrete family home in Agra, where each floor has its own character and three generations still live as one.",
     "facts": [
       [
         "Category",
@@ -18,7 +18,7 @@ window.PORTFOLIO = [
       ],
       [
         "Location",
-        "Agra, India"
+        "Lajpat Kunj, Agra, India"
       ],
       [
         "Built-up area",
@@ -34,8 +34,8 @@ window.PORTFOLIO = [
       ]
     ],
     "description": [
-      "Sukh Sagar is a sincere attempt to give each member of a family a space of their own while keeping them connected as a collective. The terracotta-clad front of the building changes from solid to grooved to louvred, controlling light and ventilation to the interiors. Inside, a slate-clad entrance lobby and a rotating bookshelf create a dramatic first impression.",
-      "Each floor has its own identity. The first floor is Scandinavian, rustic and textured; the second is earthy, white and simple; the third is contemporary and exposed, pairing white Carrara with black Marquina marble on the floor so the public spaces have a classical touch while the private rooms sit on the other side of the plan."
+      "The Terracotta House stands like a warm oasis next to its neighbour. It sets neutral grey concrete against earthy terracotta: terracotta tiles wrap the facade to shield the life inside, while a walkway and lush greens create a gentler world outside. The home is shared by a family of five across three generations.",
+      "The front of the building shifts from solid to grooved to louvred, controlling light and ventilation to the interiors. Inside, a slate-clad entrance lobby and a rotating bookshelf make a dramatic first impression. Each floor has its own identity: the first is Scandinavian, rustic and textured; the second is earthy, white and simple; the third is contemporary and exposed, pairing white Carrara with black Marquina marble."
     ],
     "challenges": [
       "Working within an existing apartment-building context",
@@ -45,23 +45,126 @@ window.PORTFOLIO = [
     "layout": "spread",
     "images": [
       {
-        "src": "assets/img/portfolio/sukh-sagar/01.jpg",
-        "alt": "Sukh Sagar Residence: exterior and project details"
+        "src": "assets/img/portfolio/terracotta-house/01.jpg",
+        "alt": "Terracotta House: concept, site analysis, plans and facade materials"
       },
       {
-        "src": "assets/img/portfolio/sukh-sagar/02.jpg",
-        "alt": "Sukh Sagar Residence: concept, material palette and entrance lobby"
+        "src": "assets/img/portfolio/terracotta-house/02.jpg",
+        "alt": "Terracotta House: floor plans, sections and interiors"
       },
       {
-        "src": "assets/img/portfolio/sukh-sagar/03.jpg",
-        "alt": "Sukh Sagar Residence: first floor plan and interiors"
+        "src": "assets/img/portfolio/terracotta-house/03.jpg",
+        "alt": "Terracotta House: key elements, sections and gallery spaces"
       },
       {
-        "src": "assets/img/portfolio/sukh-sagar/04.jpg",
-        "alt": "Sukh Sagar Residence: second floor plan and interiors"
+        "src": "assets/img/portfolio/terracotta-house/04.jpg",
+        "alt": "Terracotta House: kitchen and living spaces with details"
+      },
+      {
+        "src": "assets/img/portfolio/terracotta-house/05.jpg",
+        "alt": "Terracotta House: bedroom interiors and joinery details"
+      },
+      {
+        "src": "assets/img/portfolio/terracotta-house/06.jpg",
+        "alt": "Terracotta House: fun concepts and material board"
+      },
+      {
+        "src": "assets/img/portfolio/terracotta-house/07.jpg",
+        "alt": "Terracotta House: elevation, section and false ceiling plan"
+      },
+      {
+        "src": "assets/img/portfolio/terracotta-house/08.jpg",
+        "alt": "Terracotta House: living and dining interiors with plan"
+      },
+      {
+        "src": "assets/img/portfolio/terracotta-house/09.jpg",
+        "alt": "Terracotta House: interior photographs"
+      },
+      {
+        "src": "assets/img/portfolio/terracotta-house/10.jpg",
+        "alt": "Terracotta House: book rack detail and double-height interiors"
+      },
+      {
+        "src": "assets/img/portfolio/terracotta-house/11.jpg",
+        "alt": "Terracotta House: bedroom interior"
       }
     ],
-    "thumb": "assets/img/portfolio/thumbs/sukh-sagar.jpg"
+    "thumb": "assets/img/portfolio/thumbs/terracotta-house.jpg"
+  },
+  {
+    "slug": "southex-residence",
+    "title": "Portrait in Concrete, South Ex Residence",
+    "category": "residential",
+    "categoryLabel": "Residential",
+    "firm": "Archohm Consults",
+    "summary": "A compact, seven-level concrete home in South Ex, New Delhi, designed so three generations each get their own space, light and privacy.",
+    "facts": [
+      [
+        "Category",
+        "Residential"
+      ],
+      [
+        "Location",
+        "South Ex II, New Delhi, India"
+      ],
+      [
+        "Built-up area",
+        "6,750 sq ft"
+      ],
+      [
+        "Carpet area",
+        "5,500 sq ft"
+      ],
+      [
+        "Completed",
+        "18 April 2021"
+      ],
+      [
+        "Principal architect",
+        "Sourabh Gupta"
+      ],
+      [
+        "Firm",
+        "Archohm Consults"
+      ]
+    ],
+    "description": [
+      "Portrait in Concrete is a compact residence set within the dense fabric of South Ex. The client wanted a pragmatic home for three generations of one family, so the design team noted every family member's likes, dislikes and hobbies and used them to shape personal spaces. The plot is split into two halves with separate living areas, linked by shared spaces.",
+      "On a narrow south-facing plot, with a neighbour at arm's length, concrete became the main material to make the most of the interior. Narrow openings in the facade let light and shadow play inside, a triple-height living space greets you on entry, and a pool with a retractable roof, a terrace garden and a projector screen sit at the top. The terrace and formal living room frame the sky behind high parapets, a deliberate game of hide and seek between view and light."
+    ],
+    "challenges": [
+      "A house roughly the width of a car, so internal space had to be maximised",
+      "Providing solitude without losing light and circulation on a dense, south-facing plot",
+      "Meeting the needs of three generations in one vertical house"
+    ],
+    "layout": "spread",
+    "images": [
+      {
+        "src": "assets/img/portfolio/southex-residence/01.jpg",
+        "alt": "Portrait in Concrete: the brief, stilt floor plan and elevations"
+      },
+      {
+        "src": "assets/img/portfolio/southex-residence/02.jpg",
+        "alt": "Portrait in Concrete: design intent, section and materials"
+      },
+      {
+        "src": "assets/img/portfolio/southex-residence/03.jpg",
+        "alt": "Portrait in Concrete: exterior and interior views"
+      },
+      {
+        "src": "assets/img/portfolio/southex-residence/04.jpg",
+        "alt": "Portrait in Concrete: triple-height living and stair"
+      },
+      {
+        "src": "assets/img/portfolio/southex-residence/05.jpg",
+        "alt": "Portrait in Concrete: entrance corridor and living room"
+      },
+      {
+        "src": "assets/img/portfolio/southex-residence/06.jpg",
+        "alt": "Portrait in Concrete: pool, terrace and night views"
+      }
+    ],
+    "thumb": "assets/img/portfolio/thumbs/southex-residence.jpg"
   },
   {
     "slug": "amplus-solar-office",
@@ -69,7 +172,7 @@ window.PORTFOLIO = [
     "category": "workplace",
     "categoryLabel": "Workplace",
     "firm": "Archohm Consults",
-    "summary": "An open, egalitarian office for a young solar company, built around circular forms, bright colour and easy interaction.",
+    "summary": "An open, egalitarian office for a young solar company, built around circular forms, bright orange and easy interaction.",
     "facts": [
       [
         "Category",
@@ -97,8 +200,8 @@ window.PORTFOLIO = [
       ]
     ],
     "description": [
-      "The brief called for an open plan that reflects the energy of the company's people. Functions are grouped and arranged in sequence according to how they relate to each other: meeting rooms, work zones and a lounge, with a spacious lobby, reception and circular waiting areas forming the visitor interface.",
-      "Circular forms and light sources echo the company's solar profile, while citrus colours and transparent glazing give the meeting areas a lively presence. Workstations sit in linear groups between the columns, dropping office hierarchy in favour of openness, and a stepped timber lounge with phone booths and a Corten-steel feature wall gives people an informal place to meet or take a call."
+      "The brief was to design the Gurgaon interiors of Amplus Energy Solutions, a leader in distributed solar and energy solutions for industrial and commercial customers. The building is a typical glass-clad container, so the challenge was to create a work environment that nurtures the young, vibrant character of the team, drops office hierarchy and invites the many visitors who come through.",
+      "The open plan groups spaces by function and relationship: meeting rooms, workstations and a lounge, with a spacious lobby, reception and circular waiting spaces forming the visitor interface. Orange stands for vitality and energy, while linear timber workstations with planters, an open ceiling, a stepped timber amphitheatre and glazed phone booths encourage people to collaborate. The budget shaped every design decision."
     ],
     "challenges": [
       "Expressing the brand identity through the interior",
@@ -109,14 +212,85 @@ window.PORTFOLIO = [
     "images": [
       {
         "src": "assets/img/portfolio/amplus-solar-office/01.jpg",
-        "alt": "Amplus Solar Corporate Office: sixth floor plan and reception"
+        "alt": "Amplus Solar Office: concept, key elements and site analysis"
       },
       {
         "src": "assets/img/portfolio/amplus-solar-office/02.jpg",
-        "alt": "Amplus Solar Corporate Office: workstations, amphitheatre seating and sections"
+        "alt": "Amplus Solar Office: floor plans and programme"
+      },
+      {
+        "src": "assets/img/portfolio/amplus-solar-office/03.jpg",
+        "alt": "Amplus Solar Office: conference room details and sections"
+      },
+      {
+        "src": "assets/img/portfolio/amplus-solar-office/04.jpg",
+        "alt": "Amplus Solar Office: 3D views and site photographs"
       }
     ],
     "thumb": "assets/img/portfolio/thumbs/amplus-solar-office.jpg"
+  },
+  {
+    "slug": "detroit-cafe",
+    "title": "Detroit Cafe",
+    "category": "hospitality",
+    "categoryLabel": "Hospitality",
+    "firm": "Archohm Consults",
+    "summary": "An industrial, raw and rough two-level cafe and bar in Connaught Place where a vintage car and a double-decker bus are part of the furniture.",
+    "facts": [
+      [
+        "Category",
+        "Hospitality"
+      ],
+      [
+        "Client",
+        "Arpan & Ajit"
+      ],
+      [
+        "Location",
+        "Connaught Place, New Delhi"
+      ],
+      [
+        "Area",
+        "750 sq m"
+      ],
+      [
+        "Duration",
+        "2016–17"
+      ],
+      [
+        "Firm",
+        "Archohm Consults"
+      ]
+    ],
+    "description": [
+      "Detroit Cafe is divided into distinct zones: the bar counter, a lounge, dining, an exclusive-in area and a table built around a vintage car. Yellow road markings on the floor give the look of a street, and rolling shutters with mirrors behind them create a different ambience for the dance-floor-cum-dining area.",
+      "The most premium spot is the car lift, which moves between floors. On the terrace level, the glass cube and a backdrop of spare parts complete the garage-meets-lounge look."
+    ],
+    "challenges": [
+      "Designing with execution possibilities in mind",
+      "Following the by-laws that applied to the site",
+      "Staying within budget"
+    ],
+    "layout": "spread",
+    "images": [
+      {
+        "src": "assets/img/portfolio/detroit-cafe/01.jpg",
+        "alt": "Detroit Cafe: floor plans and views"
+      },
+      {
+        "src": "assets/img/portfolio/detroit-cafe/02.jpg",
+        "alt": "Detroit Cafe: car lounge and double-decker dining"
+      },
+      {
+        "src": "assets/img/portfolio/detroit-cafe/03.jpg",
+        "alt": "Detroit Cafe: bar with suspended car and neon details"
+      },
+      {
+        "src": "assets/img/portfolio/detroit-cafe/04.jpg",
+        "alt": "Detroit Cafe: lounge, finishes and textures"
+      }
+    ],
+    "thumb": "assets/img/portfolio/thumbs/detroit-cafe.jpg"
   },
   {
     "slug": "design-village",
@@ -173,57 +347,6 @@ window.PORTFOLIO = [
       }
     ],
     "thumb": "assets/img/portfolio/thumbs/design-village.jpg"
-  },
-  {
-    "slug": "detroit-cafe",
-    "title": "Detroit Cafe",
-    "category": "hospitality",
-    "categoryLabel": "Hospitality",
-    "firm": "Archohm Consults",
-    "summary": "An industrial, raw and rough two-level cafe and bar in Connaught Place where a vintage car is part of the furniture.",
-    "facts": [
-      [
-        "Category",
-        "Hospitality"
-      ],
-      [
-        "Client",
-        "Arpan & Ajit"
-      ],
-      [
-        "Location",
-        "Connaught Place, Delhi"
-      ],
-      [
-        "Area",
-        "750 sq m"
-      ],
-      [
-        "Duration",
-        "2016–17"
-      ],
-      [
-        "Firm",
-        "Archohm Consults"
-      ]
-    ],
-    "description": [
-      "Detroit Cafe is divided into distinct zones: the bar counter, a lounge, dining, an exclusive-in area and a table built around a vintage 1970 car. Yellow road markings on the floor give the look of a street, and rolling shutters with mirrors behind them create a different ambience for the dance-floor-cum-dining area.",
-      "The most premium spot is the car lift, which moves between floors. On the terrace level, the glass cube and a backdrop of spare parts complete the garage-meets-lounge look."
-    ],
-    "challenges": [
-      "Designing with execution possibilities in mind",
-      "Following the by-laws that applied to the site",
-      "Staying within budget"
-    ],
-    "layout": "spread",
-    "images": [
-      {
-        "src": "assets/img/portfolio/detroit-cafe/01.jpg",
-        "alt": "Detroit Cafe: floor plans, bar, car table and terrace"
-      }
-    ],
-    "thumb": "assets/img/portfolio/thumbs/detroit-cafe.jpg"
   },
   {
     "slug": "cognizant-bangalore",

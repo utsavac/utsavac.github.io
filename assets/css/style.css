@@ -15,7 +15,7 @@ body {
 }
 
 a {
-  color: #34b7a7;
+  color: #b9652f;
   text-decoration: none;
 }
 
@@ -62,7 +62,7 @@ h6 {
   position: fixed;
   top: calc(50% - 30px);
   left: calc(50% - 30px);
-  border: 6px solid #34b7a7;
+  border: 6px solid #b9652f;
   border-top-color: #dcf5f2;
   border-radius: 50%;
   width: 60px;
@@ -90,7 +90,7 @@ h6 {
   right: 15px;
   bottom: 15px;
   z-index: 996;
-  background: #34b7a7;
+  background: #b9652f;
   width: 40px;
   height: 40px;
   border-radius: 50px;
@@ -164,7 +164,7 @@ h6 {
 }
 
 .header-social-links a:hover {
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 /*--------------------------------------------------------------
@@ -218,7 +218,7 @@ h6 {
   height: 2px;
   bottom: -5px;
   left: 0;
-  background-color: #34b7a7;
+  background-color: #b9652f;
   visibility: hidden;
   width: 0px;
   transition: all 0.3s ease-in-out 0s;
@@ -273,7 +273,7 @@ h6 {
 .navbar .dropdown ul a:hover,
 .navbar .dropdown ul .active:hover,
 .navbar .dropdown ul li:hover>a {
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .navbar .dropdown:hover>ul {
@@ -373,7 +373,7 @@ h6 {
 .navbar-mobile a:hover,
 .navbar-mobile .active,
 .navbar-mobile li:hover>a {
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .navbar-mobile .getstarted,
@@ -408,7 +408,7 @@ h6 {
 .navbar-mobile .dropdown ul a:hover,
 .navbar-mobile .dropdown ul .active:hover,
 .navbar-mobile .dropdown ul li:hover>a {
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .navbar-mobile .dropdown>.dropdown-active {
@@ -466,7 +466,7 @@ h6 {
 }
 
 #hero .btn-about:hover {
-  background: #3dc8b7;
+  background: #9a4f22;
 }
 
 @media (min-width: 1024px) {
@@ -542,7 +542,7 @@ section {
   display: block;
   width: 50px;
   height: 3px;
-  background: #34b7a7;
+  background: #b9652f;
   bottom: 0;
   left: calc(50% - 25px);
 }
@@ -586,8 +586,8 @@ section {
 }
 
 .cta .cta-btn:hover {
-  background: #34b7a7;
-  border: 2px solid #34b7a7;
+  background: #b9652f;
+  border: 2px solid #b9652f;
 }
 
 @media (max-width: 1024px) {
@@ -625,7 +625,7 @@ section {
 .about .content ul i {
   font-size: 20px;
   padding-right: 2px;
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .about .content p:last-child {
@@ -665,7 +665,7 @@ section {
   width: 1px;
   height: 10px;
   transition: 0.9s;
-  background-color: #34b7a7;
+  background-color: #b9652f;
 }
 
 /*--------------------------------------------------------------
@@ -674,7 +674,7 @@ section {
 .facts .counters span {
   font-size: 48px;
   display: block;
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .facts .counters p {
@@ -760,11 +760,11 @@ section {
   height: 12px;
   background-color: #fff;
   opacity: 1;
-  border: 1px solid #34b7a7;
+  border: 1px solid #b9652f;
 }
 
 .testimonials .swiper-pagination .swiper-pagination-bullet-active {
-  background-color: #34b7a7;
+  background-color: #b9652f;
 }
 
 /*--------------------------------------------------------------
@@ -781,7 +781,7 @@ section {
 .resume .resume-item {
   padding: 0 0 20px 20px;
   margin-top: -2px;
-  border-left: 2px solid #34b7a7;
+  border-left: 2px solid #b9652f;
   position: relative;
 }
 
@@ -790,18 +790,18 @@ section {
   font-size: 18px;
   font-weight: 600;
   font-family: "Poppins", sans-serif;
-  color: #1d685f;
+  color: #7a3f1c;
   margin-bottom: 10px;
 }
 
 .resume .resume-item h5 {
   font-size: 16px;
-  background: #effbf9;
+  background: #fbf0e4;
   padding: 5px 15px;
   display: inline-block;
   font-weight: 600;
   margin-bottom: 10px;
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .resume .resume-item ul {
@@ -825,7 +825,7 @@ section {
   left: -9px;
   top: 0;
   background: #fff;
-  border: 2px solid #34b7a7;
+  border: 2px solid #b9652f;
 }
 
 /*--------------------------------------------------------------
@@ -987,7 +987,7 @@ section {
 .portfolio #portfolio-flters li:hover,
 .portfolio #portfolio-flters li.filter-active {
   color: #fff;
-  background: #34b7a7;
+  background: #b9652f;
 }
 
 .portfolio #portfolio-flters li:last-child {
@@ -1100,11 +1100,11 @@ section {
   height: 12px;
   background-color: #fff;
   opacity: 1;
-  border: 1px solid #34b7a7;
+  border: 1px solid #b9652f;
 }
 
 .portfolio-details .portfolio-details-slider .swiper-pagination .swiper-pagination-bullet-active {
-  background-color: #34b7a7;
+  background-color: #b9652f;
 }
 
 .portfolio-details .portfolio-info {
@@ -1154,11 +1154,11 @@ section {
 
 .contact .info i {
   font-size: 20px;
-  color: #34b7a7;
+  color: #b9652f;
   float: left;
   width: 44px;
   height: 44px;
-  background: #effbf9;
+  background: #fbf0e4;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1189,7 +1189,7 @@ section {
 .contact .info .email:hover i,
 .contact .info .address:hover i,
 .contact .info .phone:hover i {
-  background: #34b7a7;
+  background: #b9652f;
   color: #fff;
 }
 
@@ -1248,7 +1248,7 @@ section {
 
 .contact .php-email-form input:focus,
 .contact .php-email-form textarea:focus {
-  border-color: #34b7a7;
+  border-color: #b9652f;
 }
 
 .contact .php-email-form input {
@@ -1260,7 +1260,7 @@ section {
 }
 
 .contact .php-email-form button[type=submit] {
-  background: #34b7a7;
+  background: #b9652f;
   border: 0;
   padding: 10px 30px 12px 30px;
   color: #fff;
@@ -1269,7 +1269,7 @@ section {
 }
 
 .contact .php-email-form button[type=submit]:hover {
-  background: #3dc8b7;
+  background: #9a4f22;
 }
 
 @keyframes animate-loading {
@@ -1299,7 +1299,7 @@ section {
 }
 
 #footer .credits a {
-  color: #34b7a7;
+  color: #b9652f;
 }
 /*--------------------------------------------------------------
 # Visitor counter
@@ -1325,7 +1325,7 @@ section {
 
 #visit-counter .visit-count {
   font-weight: 600;
-  color: #34b7a7;
+  color: #b9652f;
   font-variant-numeric: tabular-nums;
 }
 
@@ -1355,7 +1355,7 @@ section {
   margin-top: 16px;
   padding: 10px 32px;
   border-radius: 50px;
-  background: #34b7a7;
+  background: #b9652f;
   color: #fff;
   font-family: "Raleway", sans-serif;
   font-weight: 600;
@@ -1366,7 +1366,7 @@ section {
 }
 
 .btn-about-cta:hover {
-  background: #3dc8b7;
+  background: #9a4f22;
   color: #fff;
 }
 
@@ -1377,7 +1377,7 @@ section {
 }
 
 .contact .info .linkedin-info:hover i {
-  background: #34b7a7;
+  background: #b9652f;
   color: #fff;
 }
 
@@ -1386,7 +1386,7 @@ section {
 }
 
 .contact .info p a:hover {
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .contact iframe {
@@ -1398,7 +1398,7 @@ section {
   font-size: 18px;
   font-weight: 600;
   font-family: "Poppins", sans-serif;
-  color: #1d685f;
+  color: #7a3f1c;
   margin-bottom: 16px;
 }
 
@@ -1411,9 +1411,9 @@ section {
 .skills .skill-tag {
   padding: 8px 16px;
   border-radius: 50px;
-  background: #effbf9;
+  background: #fbf0e4;
   border: 1px solid #c9efe9;
-  color: #1d685f;
+  color: #7a3f1c;
   font-size: 14px;
   font-weight: 600;
 }
@@ -1424,13 +1424,13 @@ section {
   padding: 28px;
   background: #fff;
   border: 1px solid #ececec;
-  border-left: 4px solid #34b7a7;
+  border-left: 4px solid #b9652f;
   border-radius: 4px;
 }
 
 .recognition .recognition-item i {
   font-size: 32px;
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .recognition .recognition-item h4 {
@@ -1466,7 +1466,7 @@ section {
 }
 
 .portfolio .portfolio-caption:hover {
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .portfolio .portfolio-item {
@@ -1480,12 +1480,12 @@ section {
 }
 
 .portfolio-details .pd-back a {
-  color: #1d685f;
+  color: #7a3f1c;
   font-weight: 600;
 }
 
 .portfolio-details .pd-back a:hover {
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 .portfolio-details .pd-gallery {
@@ -1534,10 +1534,10 @@ section {
 .portfolio-details .pd-award {
   margin-top: 12px;
   padding: 10px 14px;
-  background: #effbf9;
-  border-left: 4px solid #34b7a7;
+  background: #fbf0e4;
+  border-left: 4px solid #b9652f;
   font-size: 14px;
-  color: #1d685f;
+  color: #7a3f1c;
   font-weight: 600;
 }
 
@@ -1562,11 +1562,11 @@ section {
 }
 
 .portfolio-details .pd-pager a {
-  color: #1d685f;
+  color: #7a3f1c;
 }
 
 .portfolio-details .pd-pager a:hover {
-  color: #34b7a7;
+  color: #b9652f;
 }
 
 @media (max-width: 991px) {
@@ -1618,8 +1618,8 @@ section {
   display: inline-block;
   font-size: 13px;
   font-weight: 600;
-  color: #34b7a7;
-  background: #effbf9;
+  color: #b9652f;
+  background: #fbf0e4;
   padding: 2px 10px;
   margin-bottom: 8px;
 }
@@ -1650,4 +1650,193 @@ section {
 
 .contact .info .linkedin-info i {
   float: left;
+}
+
+/*--------------------------------------------------------------
+# Refresh: warm palette taken from the portfolio, calmer type
+--------------------------------------------------------------*/
+body {
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Raleway", sans-serif;
+}
+
+#header {
+  background: rgba(250, 245, 238, 0.96);
+  box-shadow: 0 1px 0 rgba(122, 63, 28, 0.12);
+}
+
+#header .logo a {
+  font-family: "Raleway", sans-serif;
+  font-weight: 300;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #3a2a20;
+}
+
+.navbar a, .navbar a:focus {
+  letter-spacing: 0.5px;
+}
+
+.section-title h2 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #3a2a20;
+}
+
+.section-title p {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.8;
+}
+
+/* Hero */
+#hero {
+  position: relative;
+}
+
+#hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+#hero h1 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 300;
+  font-size: 76px;
+  line-height: 1.05;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 2px 18px rgba(0, 30, 60, 0.45);
+}
+
+#hero h2 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  letter-spacing: 3px;
+  color: #fff;
+  margin-top: 18px;
+  text-shadow: 0 1px 12px rgba(0, 30, 60, 0.45);
+}
+
+#hero .hero-buttons .btn-about {
+  background: #b9652f;
+  border: 2px solid #b9652f;
+  color: #fff;
+  font-size: 14px;
+  padding: 12px 34px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+#hero .hero-buttons .btn-about:nth-child(2) {
+  background: transparent;
+  border-color: #fff;
+}
+
+#hero .hero-buttons .btn-about:hover {
+  background: #fff;
+  border-color: #fff;
+  color: #7a3f1c;
+}
+
+@media (min-width: 993px) {
+  #hero:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 30, 60, 0) 20%, rgba(0, 30, 60, 0.25) 100%);
+    z-index: 1;
+  }
+}
+
+@media (max-width: 992px) {
+  #hero h1 {
+    font-size: 34px;
+    letter-spacing: 6px;
+    color: #3a2a20;
+    text-shadow: none;
+  }
+
+  #hero h2 {
+    font-size: 15px;
+    letter-spacing: 1.5px;
+    color: #6b5648;
+    text-shadow: none;
+  }
+
+  #hero .hero-buttons .btn-about:nth-child(2) {
+    border-color: #b9652f;
+    color: #b9652f;
+  }
+
+  #hero .hero-buttons .btn-about:hover {
+    background: #9a4f22;
+    border-color: #9a4f22;
+    color: #fff;
+  }
+}
+
+/* About portrait */
+.about img.img-fluid {
+  border-radius: 6px;
+  box-shadow: 0 14px 40px rgba(58, 42, 32, 0.18);
+}
+
+/* Portfolio cards */
+.portfolio #portfolio-flters li {
+  font-family: "Raleway", sans-serif;
+  letter-spacing: 1px;
+  border-radius: 50px;
+}
+
+.portfolio .portfolio-wrap {
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 8px 26px rgba(58, 42, 32, 0.12);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.portfolio .portfolio-wrap:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(58, 42, 32, 0.2);
+}
+
+.portfolio .portfolio-caption h4 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+}
+
+/* Project page */
+.pd-side .portfolio-description h2 {
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  color: #3a2a20;
+}
+
+.pd-gallery a {
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 6px 22px rgba(58, 42, 32, 0.12);
+}
+
+/* Cards and tags */
+.recognition .recognition-item,
+.skills .skill-tag {
+  border-color: #efdcc8;
+}
+
+#footer {
+  background: #faf5ee;
+}
+
+.resume .resume-item h4 {
+  font-family: "Raleway", sans-serif;
 }
