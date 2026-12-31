@@ -476,14 +476,28 @@ h6 {
 }
 
 @media (max-width: 992px) {
+  #hero {
+    height: auto;
+    min-height: 100vh;
+    align-items: flex-start !important;
+    background: #fff;
+    position: relative;
+  }
+
   #hero:before {
     content: "";
-    background: rgba(255, 255, 255, 0.8);
     position: absolute;
-    bottom: 0;
     top: 0;
     left: 0;
     right: 0;
+    height: 55vh;
+    min-height: 300px;
+    background: url("../img/homepage_im07.jpg") 27% 60% / cover no-repeat;
+  }
+
+  #hero .container {
+    padding-top: calc(max(55vh, 300px) + 30px);
+    padding-bottom: 40px;
   }
 
   #hero h1 {
@@ -1582,4 +1596,58 @@ section {
 .contact .php-email-form .error-message a {
   color: #fff;
   text-decoration: underline;
+}
+
+/* Resume: one entry per company, several roles inside */
+.resume .resume-role {
+  margin-bottom: 18px;
+}
+
+.resume .resume-role h5 {
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  background: none;
+  color: #222222;
+  padding: 0;
+  margin: 0 0 2px 0;
+  display: block;
+}
+
+.resume .resume-role .role-dates {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #34b7a7;
+  background: #effbf9;
+  padding: 2px 10px;
+  margin-bottom: 8px;
+}
+
+.resume .resume-role ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.resume .resume-role ul li {
+  padding-bottom: 6px;
+}
+
+/* Contact: even spacing between info rows */
+.contact .info .address,
+.contact .info .email,
+.contact .info .phone,
+.contact .info .linkedin-info {
+  position: relative;
+  min-height: 44px;
+}
+
+.contact .info .email,
+.contact .info .phone,
+.contact .info .linkedin-info {
+  margin-top: 30px;
+}
+
+.contact .info .linkedin-info i {
+  float: left;
 }
