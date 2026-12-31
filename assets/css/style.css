@@ -1321,3 +1321,265 @@ section {
     padding: 5px 14px;
   }
 }
+
+/*--------------------------------------------------------------
+# Site additions (portfolio, skills tags, recognition, forms)
+--------------------------------------------------------------*/
+#hero .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 16px;
+}
+
+#hero .hero-buttons .btn-about {
+  margin-top: 30px;
+}
+
+.btn-about-cta {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 32px;
+  border-radius: 50px;
+  background: #34b7a7;
+  color: #fff;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 14px;
+  transition: 0.4s;
+}
+
+.btn-about-cta:hover {
+  background: #3dc8b7;
+  color: #fff;
+}
+
+.contact .info .email,
+.contact .info .phone,
+.contact .info .linkedin-info {
+  margin-top: 40px;
+}
+
+.contact .info .linkedin-info:hover i {
+  background: #34b7a7;
+  color: #fff;
+}
+
+.contact .info p a {
+  color: #555555;
+}
+
+.contact .info p a:hover {
+  color: #34b7a7;
+}
+
+.contact iframe {
+  max-width: 100%;
+}
+
+/* Skills as tags */
+.skills .skill-heading {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  color: #1d685f;
+  margin-bottom: 16px;
+}
+
+.skills .skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills .skill-tag {
+  padding: 8px 16px;
+  border-radius: 50px;
+  background: #effbf9;
+  border: 1px solid #c9efe9;
+  color: #1d685f;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Recognition */
+.recognition .recognition-item {
+  width: 100%;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #ececec;
+  border-left: 4px solid #34b7a7;
+  border-radius: 4px;
+}
+
+.recognition .recognition-item i {
+  font-size: 32px;
+  color: #34b7a7;
+}
+
+.recognition .recognition-item h4 {
+  margin: 10px 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  color: #222222;
+}
+
+.recognition .recognition-item p {
+  margin: 0;
+  font-size: 14px;
+  color: #555555;
+}
+
+/* Portfolio cards */
+.portfolio .portfolio-wrap img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.portfolio .portfolio-caption {
+  display: block;
+  margin-top: 10px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #222222;
+}
+
+.portfolio .portfolio-caption:hover {
+  color: #34b7a7;
+}
+
+.portfolio .portfolio-item {
+  margin-bottom: 20px;
+}
+
+/* Portfolio details */
+.portfolio-details .pd-back {
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.portfolio-details .pd-back a {
+  color: #1d685f;
+  font-weight: 600;
+}
+
+.portfolio-details .pd-back a:hover {
+  color: #34b7a7;
+}
+
+.portfolio-details .pd-gallery {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+
+.portfolio-details .pd-gallery.pd-portrait {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.portfolio-details .pd-gallery a {
+  display: block;
+  border: 1px solid #ececec;
+  background: #fff;
+  cursor: zoom-in;
+}
+
+.portfolio-details .pd-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.portfolio-details .pd-hint {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #777;
+}
+
+.portfolio-details .pd-side {
+  position: sticky;
+  top: 100px;
+}
+
+.portfolio-details .portfolio-info ul {
+  padding: 0;
+  list-style: none;
+}
+
+.portfolio-details .portfolio-info ul li {
+  font-size: 15px;
+}
+
+.portfolio-details .pd-award {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #effbf9;
+  border-left: 4px solid #34b7a7;
+  font-size: 14px;
+  color: #1d685f;
+  font-weight: 600;
+}
+
+.portfolio-details .portfolio-description h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 18px 0 8px;
+}
+
+.portfolio-details .portfolio-description ul {
+  padding-left: 20px;
+}
+
+.portfolio-details .pd-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #ececec;
+  font-weight: 600;
+}
+
+.portfolio-details .pd-pager a {
+  color: #1d685f;
+}
+
+.portfolio-details .pd-pager a:hover {
+  color: #34b7a7;
+}
+
+@media (max-width: 991px) {
+  .portfolio-details .pd-side {
+    position: static;
+  }
+}
+
+@media (max-width: 575px) {
+  .portfolio-details .pd-gallery.pd-portrait {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Contact form states (replaces php-email-form helper) */
+.contact .php-email-form .loading.d-block,
+.contact .php-email-form .error-message.d-block,
+.contact .php-email-form .sent-message.d-block {
+  display: block;
+}
+
+.contact .php-email-form button[type=submit]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.contact .php-email-form .error-message a {
+  color: #fff;
+  text-decoration: underline;
+}
