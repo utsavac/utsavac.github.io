@@ -1,11 +1,11 @@
-# Refreshes assets/data/stats.json (number of visitor countries) once a day
+# Refreshes assets/data/stats.json (number of visitor countries) once an hour
 # from GoatCounter, so the website footer can show it.
 # Needs a repository secret named GOATCOUNTER_TOKEN (see setup notes).
 name: Update visitor stats
 
 on:
   schedule:
-    - cron: '17 9 * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:
