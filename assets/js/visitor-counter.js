@@ -41,7 +41,10 @@
     fetch('assets/data/stats.json', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
-        if (!d || !d.countries) return;
+        if (!d) return;
+        // Fallback total if the live counter is unavailable.
+        if (d.total && numEl.textContent === '\u2013') show(d.total);
+        if (!d.countries) return;
         var c = box.querySelector('.visit-countries');
         var g = box.querySelector('.visit-globe');
         var sep = box.querySelector('.visit-sep');

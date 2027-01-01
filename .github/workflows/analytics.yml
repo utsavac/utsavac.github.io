@@ -39,8 +39,20 @@ jobs:
 
           COUNTRIES=$(jq '[.stats[] | select(.count > 0)] | length' loc.json)
           echo "Countries: $COUNTRIES"
-          jq -n --argjson c "$COUNTRIES" --arg u "$END" '{countries:$c, updated:$u}' > assets/data/stats.json
-          rm -f loc.json me.json
+
+          echo "--- total pageviews"
+          TCODE=$(curl -sS -o tot.json -w "%{http_code}" \
+            -H "Authorization: Bearer $GC_TOKEN" \
+            "$BASE/stats/total?start=2020-01-01T00:00:00Z&end=$END")
+          echo "HTTP $TCODE"
+          cat tot.json; echo
+          TOTAL=0
+          if [ "$TCODE" = "200" ]; then TOTAL=$(jq '.total // 0' tot.json); fi
+          echo "Total: $TOTAL"
+
+          jq -n --argjson c "$COUNTRIES" --argjson t "$TOTAL" --arg u "$END" \
+            '{countries:$c, total:$t, updated:$u}' > assets/data/stats.json
+          rm -f loc.json me.json tot.json
 
       - name: Commit if changed
         run: |
