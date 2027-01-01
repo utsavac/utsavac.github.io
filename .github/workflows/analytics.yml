@@ -1,0 +1,40 @@
+# Refreshes assets/data/stats.json (number of visitor countries) once a day
+# from GoatCounter, so the website footer can show it.
+# Needs a repository secret named GOATCOUNTER_TOKEN (see setup notes).
+name: Update visitor stats
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch countries from GoatCounter
+        env:
+          GC_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+        run: |
+          set -euo pipefail
+          END=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          curl -fsS \
+            -H "Authorization: Bearer $GC_TOKEN" \
+            "https://sanjanajain.goatcounter.com/api/v0/stats/locations?start=2020-01-01T00:00:00Z&end=$END&limit=100" \
+            -o loc.json
+          COUNTRIES=$(jq '[.stats[] | select(.count > 0)] | length' loc.json)
+          echo "Countries: $COUNTRIES"
+          jq -n --argjson c "$COUNTRIES" --arg u "$END" '{countries:$c, updated:$u}' > assets/data/stats.json
+          rm loc.json
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add assets/data/stats.json
+          git diff --cached --quiet || (git commit -m "Update visitor stats" && git push)
