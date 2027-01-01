@@ -2083,3 +2083,78 @@ h1, h2, h3, h4 {
 .home, .home section {
   overflow-x: clip;
 }
+
+/* Hero: one interior photograph for every screen size */
+#hero {
+  background: #3a2a20 url("../img/hero.jpg") center center / cover no-repeat;
+  height: 100vh;
+  min-height: 520px;
+  align-items: center !important;
+}
+
+#hero:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(30, 20, 12, 0.35) 0%, rgba(30, 20, 12, 0.55) 100%);
+  z-index: 1;
+}
+
+#hero:after {
+  display: none;
+}
+
+#hero .container {
+  padding-top: 70px;
+  padding-bottom: 0;
+}
+
+#hero h1,
+#hero h2 {
+  color: #fff !important;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+}
+
+#hero .hero-buttons .btn-about:nth-child(2) {
+  border-color: #fff;
+  color: #fff;
+}
+
+#hero .hero-buttons .btn-about:hover {
+  background: #fff;
+  border-color: #fff;
+  color: #7a3f1c;
+}
+
+@media (max-width: 992px) {
+  #hero {
+    height: auto;
+    min-height: 100svh;
+    background-position: 42% center;
+  }
+
+  #hero .container {
+    padding-top: 58px;
+  }
+
+  #hero h1 {
+    font-size: 34px;
+    letter-spacing: 6px;
+  }
+
+  #hero h2 {
+    font-size: 16px;
+    letter-spacing: 1.5px;
+  }
+}
+
+.home-portrait {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+#hero:before {
+  height: auto !important;
+  min-height: 0 !important;
+  bottom: 0;
+}

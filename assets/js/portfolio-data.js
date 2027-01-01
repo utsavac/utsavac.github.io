@@ -45,47 +45,47 @@ window.PORTFOLIO = [
     "layout": "spread",
     "images": [
       {
-        "src": "assets/img/portfolio/terracotta-house/01.jpg",
+        "src": "assets/img/portfolio/terracotta-house/01.jpg?v=4",
         "alt": "Terracotta House: concept, site analysis, plans and facade materials"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/02.jpg",
+        "src": "assets/img/portfolio/terracotta-house/02.jpg?v=4",
         "alt": "Terracotta House: floor plans, sections and interiors"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/03.jpg",
+        "src": "assets/img/portfolio/terracotta-house/03.jpg?v=4",
         "alt": "Terracotta House: key elements, sections and gallery spaces"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/04.jpg",
+        "src": "assets/img/portfolio/terracotta-house/04.jpg?v=4",
         "alt": "Terracotta House: kitchen and living spaces with details"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/05.jpg",
+        "src": "assets/img/portfolio/terracotta-house/05.jpg?v=4",
         "alt": "Terracotta House: bedroom interiors and joinery details"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/06.jpg",
+        "src": "assets/img/portfolio/terracotta-house/06.jpg?v=4",
         "alt": "Terracotta House: fun concepts and material board"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/07.jpg",
+        "src": "assets/img/portfolio/terracotta-house/07.jpg?v=4",
         "alt": "Terracotta House: elevation, section and false ceiling plan"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/08.jpg",
+        "src": "assets/img/portfolio/terracotta-house/08.jpg?v=4",
         "alt": "Terracotta House: living and dining interiors with plan"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/09.jpg",
+        "src": "assets/img/portfolio/terracotta-house/09.jpg?v=4",
         "alt": "Terracotta House: interior photographs"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/10.jpg",
+        "src": "assets/img/portfolio/terracotta-house/10.jpg?v=4",
         "alt": "Terracotta House: book rack detail and double-height interiors"
       },
       {
-        "src": "assets/img/portfolio/terracotta-house/11.jpg",
+        "src": "assets/img/portfolio/terracotta-house/11.jpg?v=4",
         "alt": "Terracotta House: bedroom interior"
       }
     ],
@@ -140,27 +140,27 @@ window.PORTFOLIO = [
     "layout": "spread",
     "images": [
       {
-        "src": "assets/img/portfolio/southex-residence/01.jpg",
+        "src": "assets/img/portfolio/southex-residence/01.jpg?v=4",
         "alt": "Portrait in Concrete: the brief, stilt floor plan and elevations"
       },
       {
-        "src": "assets/img/portfolio/southex-residence/02.jpg",
+        "src": "assets/img/portfolio/southex-residence/02.jpg?v=4",
         "alt": "Portrait in Concrete: design intent, section and materials"
       },
       {
-        "src": "assets/img/portfolio/southex-residence/03.jpg",
+        "src": "assets/img/portfolio/southex-residence/03.jpg?v=4",
         "alt": "Portrait in Concrete: exterior and interior views"
       },
       {
-        "src": "assets/img/portfolio/southex-residence/04.jpg",
+        "src": "assets/img/portfolio/southex-residence/04.jpg?v=4",
         "alt": "Portrait in Concrete: triple-height living and stair"
       },
       {
-        "src": "assets/img/portfolio/southex-residence/05.jpg",
+        "src": "assets/img/portfolio/southex-residence/05.jpg?v=4",
         "alt": "Portrait in Concrete: entrance corridor and living room"
       },
       {
-        "src": "assets/img/portfolio/southex-residence/06.jpg",
+        "src": "assets/img/portfolio/southex-residence/06.jpg?v=4",
         "alt": "Portrait in Concrete: pool, terrace and night views"
       }
     ],
@@ -211,19 +211,19 @@ window.PORTFOLIO = [
     "layout": "spread",
     "images": [
       {
-        "src": "assets/img/portfolio/amplus-solar-office/01.jpg",
+        "src": "assets/img/portfolio/amplus-solar-office/01.jpg?v=4",
         "alt": "Amplus Solar Office: concept, key elements and site analysis"
       },
       {
-        "src": "assets/img/portfolio/amplus-solar-office/02.jpg",
+        "src": "assets/img/portfolio/amplus-solar-office/02.jpg?v=4",
         "alt": "Amplus Solar Office: floor plans and programme"
       },
       {
-        "src": "assets/img/portfolio/amplus-solar-office/03.jpg",
+        "src": "assets/img/portfolio/amplus-solar-office/03.jpg?v=4",
         "alt": "Amplus Solar Office: conference room details and sections"
       },
       {
-        "src": "assets/img/portfolio/amplus-solar-office/04.jpg",
+        "src": "assets/img/portfolio/amplus-solar-office/04.jpg?v=4",
         "alt": "Amplus Solar Office: 3D views and site photographs"
       }
     ],
@@ -274,19 +274,19 @@ window.PORTFOLIO = [
     "layout": "spread",
     "images": [
       {
-        "src": "assets/img/portfolio/detroit-cafe/01.jpg",
+        "src": "assets/img/portfolio/detroit-cafe/01.jpg?v=4",
         "alt": "Detroit Cafe: floor plans and views"
       },
       {
-        "src": "assets/img/portfolio/detroit-cafe/02.jpg",
+        "src": "assets/img/portfolio/detroit-cafe/02.jpg?v=4",
         "alt": "Detroit Cafe: car lounge and double-decker dining"
       },
       {
-        "src": "assets/img/portfolio/detroit-cafe/03.jpg",
+        "src": "assets/img/portfolio/detroit-cafe/03.jpg?v=4",
         "alt": "Detroit Cafe: bar with suspended car and neon details"
       },
       {
-        "src": "assets/img/portfolio/detroit-cafe/04.jpg",
+        "src": "assets/img/portfolio/detroit-cafe/04.jpg?v=4",
         "alt": "Detroit Cafe: lounge, finishes and textures"
       }
     ],
@@ -338,11 +338,11 @@ window.PORTFOLIO = [
     "layout": "spread",
     "images": [
       {
-        "src": "assets/img/portfolio/design-village/01.jpg",
+        "src": "assets/img/portfolio/design-village/01.jpg?v=4",
         "alt": "The Design Village: plans, concept and interiors"
       },
       {
-        "src": "assets/img/portfolio/design-village/02.jpg",
+        "src": "assets/img/portfolio/design-village/02.jpg?v=4",
         "alt": "The Design Village: before and after comparisons"
       }
     ],
@@ -389,27 +389,27 @@ window.PORTFOLIO = [
     "layout": "portrait",
     "images": [
       {
-        "src": "assets/img/portfolio/cognizant-bangalore/01.jpg",
+        "src": "assets/img/portfolio/cognizant-bangalore/01.jpg?v=4",
         "alt": "Cognizant Bangalore: entrance foyer and typical floor plan"
       },
       {
-        "src": "assets/img/portfolio/cognizant-bangalore/02.jpg",
+        "src": "assets/img/portfolio/cognizant-bangalore/02.jpg?v=4",
         "alt": "Cognizant Bangalore: zoning diagram and open modules"
       },
       {
-        "src": "assets/img/portfolio/cognizant-bangalore/03.jpg",
+        "src": "assets/img/portfolio/cognizant-bangalore/03.jpg?v=4",
         "alt": "Cognizant Bangalore: entrance facade"
       },
       {
-        "src": "assets/img/portfolio/cognizant-bangalore/04.jpg",
+        "src": "assets/img/portfolio/cognizant-bangalore/04.jpg?v=4",
         "alt": "Cognizant Bangalore: meeting rooms"
       },
       {
-        "src": "assets/img/portfolio/cognizant-bangalore/05.jpg",
+        "src": "assets/img/portfolio/cognizant-bangalore/05.jpg?v=4",
         "alt": "Cognizant Bangalore: kiosks"
       },
       {
-        "src": "assets/img/portfolio/cognizant-bangalore/06.jpg",
+        "src": "assets/img/portfolio/cognizant-bangalore/06.jpg?v=4",
         "alt": "Cognizant Bangalore: workcafe"
       }
     ],
@@ -456,27 +456,27 @@ window.PORTFOLIO = [
     "layout": "portrait",
     "images": [
       {
-        "src": "assets/img/portfolio/house-no-38/01.jpg",
+        "src": "assets/img/portfolio/house-no-38/01.jpg?v=4",
         "alt": "House No. 38: exterior and plans"
       },
       {
-        "src": "assets/img/portfolio/house-no-38/02.jpg",
+        "src": "assets/img/portfolio/house-no-38/02.jpg?v=4",
         "alt": "House No. 38: elevations and concept"
       },
       {
-        "src": "assets/img/portfolio/house-no-38/03.jpg",
+        "src": "assets/img/portfolio/house-no-38/03.jpg?v=4",
         "alt": "House No. 38: interiors"
       },
       {
-        "src": "assets/img/portfolio/house-no-38/04.jpg",
+        "src": "assets/img/portfolio/house-no-38/04.jpg?v=4",
         "alt": "House No. 38: staircase, dining and living areas"
       },
       {
-        "src": "assets/img/portfolio/house-no-38/05.jpg",
+        "src": "assets/img/portfolio/house-no-38/05.jpg?v=4",
         "alt": "House No. 38: alcove and railing details"
       },
       {
-        "src": "assets/img/portfolio/house-no-38/06.jpg",
+        "src": "assets/img/portfolio/house-no-38/06.jpg?v=4",
         "alt": "House No. 38: gate details"
       }
     ],
@@ -523,11 +523,11 @@ window.PORTFOLIO = [
     "layout": "portrait",
     "images": [
       {
-        "src": "assets/img/portfolio/cept-archives/01.jpg",
+        "src": "assets/img/portfolio/cept-archives/01.jpg?v=4",
         "alt": "CEPT Archives: interior, project details and sections"
       },
       {
-        "src": "assets/img/portfolio/cept-archives/02.jpg",
+        "src": "assets/img/portfolio/cept-archives/02.jpg?v=4",
         "alt": "CEPT Archives: plans and entrance verandah"
       }
     ],
@@ -574,11 +574,11 @@ window.PORTFOLIO = [
     "layout": "portrait",
     "images": [
       {
-        "src": "assets/img/portfolio/rti-wic-lab/01.jpg",
+        "src": "assets/img/portfolio/rti-wic-lab/01.jpg?v=4",
         "alt": "RTI research lab: project details, prototype and interiors"
       },
       {
-        "src": "assets/img/portfolio/rti-wic-lab/02.jpg",
+        "src": "assets/img/portfolio/rti-wic-lab/02.jpg?v=4",
         "alt": "RTI research lab: campus site plan and floor plan"
       }
     ],
@@ -621,19 +621,19 @@ window.PORTFOLIO = [
     "layout": "portrait",
     "images": [
       {
-        "src": "assets/img/portfolio/nova-cinema/01.jpg",
+        "src": "assets/img/portfolio/nova-cinema/01.jpg?v=4",
         "alt": "Nova Cinema: project overview and foyer view"
       },
       {
-        "src": "assets/img/portfolio/nova-cinema/02.jpg",
+        "src": "assets/img/portfolio/nova-cinema/02.jpg?v=4",
         "alt": "Nova Cinema: floor layouts"
       },
       {
-        "src": "assets/img/portfolio/nova-cinema/03.jpg",
+        "src": "assets/img/portfolio/nova-cinema/03.jpg?v=4",
         "alt": "Nova Cinema: theatre, entrance facade and signage"
       },
       {
-        "src": "assets/img/portfolio/nova-cinema/04.jpg",
+        "src": "assets/img/portfolio/nova-cinema/04.jpg?v=4",
         "alt": "Nova Cinema: views of the theatre, atrium and foyer"
       }
     ],
