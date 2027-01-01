@@ -21,16 +21,26 @@ jobs:
         env:
           GC_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
+          BASE="https://sanjanajain.goatcounter.com/api/v0"
           END=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-          curl -fsS \
+
+          echo "--- auth check (/me)"
+          curl -sS -o me.json -w "HTTP %{http_code}\n" -H "Authorization: Bearer $GC_TOKEN" "$BASE/me"
+          cat me.json; echo
+
+          echo "--- locations"
+          CODE=$(curl -sS -o loc.json -w "%{http_code}" \
             -H "Authorization: Bearer $GC_TOKEN" \
-            "https://sanjanajain.goatcounter.com/api/v0/stats/locations?start=2020-01-01T00:00:00Z&end=$END&limit=100" \
-            -o loc.json
+            "$BASE/stats/locations?start=2020-01-01T00:00:00Z&end=$END&limit=100")
+          echo "HTTP $CODE"
+          cat loc.json; echo
+          if [ "$CODE" != "200" ]; then exit 1; fi
+
           COUNTRIES=$(jq '[.stats[] | select(.count > 0)] | length' loc.json)
           echo "Countries: $COUNTRIES"
           jq -n --argjson c "$COUNTRIES" --arg u "$END" '{countries:$c, updated:$u}' > assets/data/stats.json
-          rm loc.json
+          rm -f loc.json me.json
 
       - name: Commit if changed
         run: |
