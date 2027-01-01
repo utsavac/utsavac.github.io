@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var GOATCOUNTER_CODE = 'YOUR-CODE-HERE';
+  var GOATCOUNTER_CODE = 'sanjanajain';
 
   var box = document.getElementById('visit-counter');
   if (!box) return;
